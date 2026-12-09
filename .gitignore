@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+data/
+models/
+output/
+ising_2d/results/2_*.png
+ising_2d/results/3_*.png
